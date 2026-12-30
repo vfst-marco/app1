@@ -18,4 +18,4 @@ spec:
         value: /
     backendRefs:
     - name: block-buster-service
-      port: http # The internal port of your Service
+      port: 80 # The internal port of your Service
